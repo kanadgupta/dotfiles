@@ -28,5 +28,7 @@ ln ~/Library/"Application Support"/com.mitchellh.ghostty/config.ghostty ./ghostt
 echo "Regenerating/linking mise config"
 rm ./mise.toml
 ln ~/.config/mise/config.toml ./mise.toml
+rm ./mise.lock
+ln ~/.config/mise/mise.lock ./mise.lock
 
 echo "Done!"
