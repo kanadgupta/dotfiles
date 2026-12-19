@@ -3,50 +3,50 @@
 lockfile_version = 5
 
 [[tools.gh]]
-version = "2.103.3"
+version = "2.108.0"
 backend = "aqua:cli/cli"
 specifiers = ["latest"]
 
 [tools.gh."platforms.linux-arm64"]
-checksum = "sha256:ee32df2323c8847f5fac6cb6b4b69ca75828e9329a8f22f677021f7b3306ce63"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195636"
+checksum = "sha256:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606301"
 provenance = "github-attestations"
 
 [tools.gh."platforms.linux-arm64-musl"]
-checksum = "sha256:ee32df2323c8847f5fac6cb6b4b69ca75828e9329a8f22f677021f7b3306ce63"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195636"
+checksum = "sha256:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606301"
 provenance = "github-attestations"
 
 [tools.gh."platforms.linux-x64"]
-checksum = "sha256:4c806978ffce1cec70853302a56d70ac6da4f19bae7adca4e1a8ab00633dd91d"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195621"
+checksum = "sha256:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
 
 [tools.gh."platforms.linux-x64-musl"]
-checksum = "sha256:4c806978ffce1cec70853302a56d70ac6da4f19bae7adca4e1a8ab00633dd91d"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195621"
+checksum = "sha256:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606262"
 provenance = "github-attestations"
 
 [tools.gh."platforms.macos-arm64"]
-checksum = "sha256:d700207eae9ae98fe2b89535c2c087c07823d4628c56364695a5a07ef311c062"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_arm64.zip"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195704"
+checksum = "sha256:1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606479"
 provenance = "github-attestations"
 
 [tools.gh."platforms.macos-x64"]
-checksum = "sha256:a2f86418f4350ae6e9ec60d5000bdf7665728436946a97fc27fe50e6ae752682"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_amd64.zip"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195693"
+checksum = "sha256:6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606430"
 provenance = "github-attestations"
 
 [tools.gh."platforms.windows-x64"]
-checksum = "sha256:98d0cfa794721665d7973dd728c78aff7bd836d58f10f6d7a03568eccb0a22e0"
-url = "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_windows_amd64.zip"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/679195750"
+checksum = "sha256:fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606619"
 provenance = "github-attestations"
 
 [[tools.node]]
@@ -130,48 +130,48 @@ url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/711505547"
 provenance = "github-attestations"
 
 [[tools.supabase]]
-version = "3.5.0"
+version = "3.7.0"
 backend = "aqua:supabase/cli"
 specifiers = ["latest"]
 
 [tools.supabase."platforms.linux-arm64"]
-checksum = "sha256:d2f9dff3c7f26f90f886df4ea5d9c3db49a9695a4df9a43c3582542c8c5187b8"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818382951"
+checksum = "sha256:98d9d1c94236349feb9b160625249077d759d66ea79ecadcceec77a493b6b5f3"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895798177"
 provenance = "github-attestations"
 
 [tools.supabase."platforms.linux-arm64-musl"]
-checksum = "sha256:d2f9dff3c7f26f90f886df4ea5d9c3db49a9695a4df9a43c3582542c8c5187b8"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818382951"
+checksum = "sha256:98d9d1c94236349feb9b160625249077d759d66ea79ecadcceec77a493b6b5f3"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895798177"
 provenance = "github-attestations"
 
 [tools.supabase."platforms.linux-x64"]
-checksum = "sha256:bde26c74b368a8f564e931fd2094c1549405ed62e047e42238eb8e38a9fa869c"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818383185"
+checksum = "sha256:d2e87eaf79f96dce47c3fbfb116e0e83afdd8d4bc8c5ef83261d4eb074e6b3c1"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895798411"
 provenance = "github-attestations"
 
 [tools.supabase."platforms.linux-x64-musl"]
-checksum = "sha256:bde26c74b368a8f564e931fd2094c1549405ed62e047e42238eb8e38a9fa869c"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818383185"
+checksum = "sha256:d2e87eaf79f96dce47c3fbfb116e0e83afdd8d4bc8c5ef83261d4eb074e6b3c1"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895798411"
 provenance = "github-attestations"
 
 [tools.supabase."platforms.macos-arm64"]
-checksum = "sha256:cb2a3640d496c20ad376b4a7bae709c228ef22d95bd6860c9c250f0dd35ba282"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818382434"
+checksum = "sha256:6894dde339ba4b4217a1b6d2336c5cae5d6af0bf632eef1288e503ae19b40ee7"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895797717"
 provenance = "github-attestations"
 
 [tools.supabase."platforms.macos-x64"]
-checksum = "sha256:1239c00fdbaab557e09d439806494c71344e42d0c1cca2664d0e75d9d9a7881b"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818382694"
+checksum = "sha256:63010d0833a76479addfc65ed63ea2aecd9a9c9d37d3f057ad94198dc589ca49"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895797958"
 provenance = "github-attestations"
 
 [tools.supabase."platforms.windows-x64"]
-checksum = "sha256:9fde196302ad75c6cd70535332286119092157ef5f2d843d00f850c7e02351f3"
-url = "https://github.com/supabase/cli/releases/download/v3.5.0/supabase_windows_amd64.tar.gz"
-url_api = "https://api.github.com/repos/supabase/cli/releases/assets/818383771"
+checksum = "sha256:9c427590d1abc30b297cf87dd5851b5ae96902d817e5182e28db5039b2db6506"
+url = "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_windows_amd64.tar.gz"
+url_api = "https://api.github.com/repos/supabase/cli/releases/assets/895798943"
 provenance = "github-attestations"
