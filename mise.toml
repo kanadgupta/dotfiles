@@ -2,7 +2,7 @@
 gh = "latest"
 node = "lts"
 pnpm = "latest"
-supabase = "latest"
+supabase = { version = "latest", rename_exe = "sb" }
 
 [settings]
 idiomatic_version_file_enable_tools = ["node", "pnpm"]
