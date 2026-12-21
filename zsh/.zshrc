@@ -138,3 +138,6 @@ eval "$($HOME/.local/bin/mise activate zsh)"
 
 # disables "!!" in zsh
 unsetopt banghist
+
+# disables magical directory cd'ing
+unsetopt autocd
